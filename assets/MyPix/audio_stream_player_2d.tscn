@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://ciaudarnimvoh"]
+
+[ext_resource type="AudioStream" uid="uid://dd5bqqj5c0dod" path="res://assets/MyPix/Audio/325611__shadydave__my-love-piano-loop.mp3" id="1_6ymnj"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" unique_id=1687031514]
+stream = ExtResource("1_6ymnj")
+autoplay = true

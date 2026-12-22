@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://bgchaoylsgehj"]
+
+[node name="Camera2D" type="Camera2D" unique_id=1594847341]
+zoom = Vector2(2.7, 2.7)

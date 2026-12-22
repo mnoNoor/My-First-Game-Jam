@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://brag0yat2bm8r"]
+
+[node name="Play button" type="Button" unique_id=576484183]
+text = "إلعب"

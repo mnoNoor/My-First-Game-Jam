@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cuqru0vfn43mm"]
+
+[ext_resource type="Script" uid="uid://3e8tph7tav36" path="res://scene/levels/things/ٌrebutton.gd" id="1_2jyyb"]
+
+[node name="Button" type="Button" unique_id=1719597239]
+offset_left = 113.0
+offset_top = -120.0
+offset_right = 184.0
+offset_bottom = -96.0
+theme_override_font_sizes/font_size = 11
+text = "إعادة المحاولة"
+script = ExtResource("1_2jyyb")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

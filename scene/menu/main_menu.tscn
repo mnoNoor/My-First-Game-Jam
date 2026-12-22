@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://qw48ntcpxhy5"]
+
+[ext_resource type="Script" uid="uid://b1fct30tklxwi" path="res://script/main_menu.gd" id="1_xr5np"]
+[ext_resource type="Texture2D" uid="uid://bpie5qvafa4rf" path="res://scene/menu/download.png" id="2_wttdg"]
+[ext_resource type="Texture2D" uid="uid://o6swmnhjbanj" path="res://assets/MyPix/images/1089335.jpeg.webp" id="2_xr5np"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y7cjv"]
+texture = ExtResource("2_xr5np")
+modulate_color = Color(0.32215175, 0.32215175, 0.32215175, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xr5np"]
+texture = ExtResource("2_wttdg")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ym5sv"]
+bg_color = Color(0.9019608, 0.38431373, 0.09803922, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jansr"]
+bg_color = Color(1, 0.35686275, 0.078431375, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[node name="main_menu" type="Control" unique_id=1339279410]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xr5np")
+
+[node name="Panel" type="Panel" parent="." unique_id=716989278]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_y7cjv")
+
+[node name="Panel2" type="Panel" parent="." unique_id=209642268]
+layout_mode = 0
+offset_left = -55.0
+offset_top = 388.0
+offset_right = 334.0
+offset_bottom = 726.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_xr5np")
+
+[node name="Label" type="Label" parent="." unique_id=1718584288]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -183.0
+offset_top = -118.0
+offset_right = 183.0
+offset_bottom = -38.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_font_sizes/font_size = 54
+text = "وصلة مع الشبكة"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1655123567]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -222.0
+offset_top = 24.0
+offset_right = 222.0
+offset_bottom = 214.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=2022230029]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 38
+theme_override_styles/normal = SubResource("StyleBoxFlat_ym5sv")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jansr")
+text = "إلعب"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=596688685]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 38
+theme_override_styles/normal = SubResource("StyleBoxFlat_ym5sv")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jansr")
+text = "خروج"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_exit_2_pressed"]

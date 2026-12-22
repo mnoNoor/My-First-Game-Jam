@@ -1,0 +1,82 @@
+[gd_scene format=4 uid="uid://c6gm8j8b8c3bg"]
+
+[ext_resource type="PackedScene" uid="uid://bgchaoylsgehj" path="res://scene/levels/things/camera_2d.tscn" id="1_pksfy"]
+[ext_resource type="PackedScene" uid="uid://06yn68gmqqdj" path="res://scene/levels/things/panel.tscn" id="2_6lncy"]
+[ext_resource type="Texture2D" uid="uid://c33qyieytidlw" path="res://assets/MyPix/images/cham3.jpg" id="3_imcex"]
+[ext_resource type="PackedScene" uid="uid://2ysgim34xqhl" path="res://scene/levels/things/tile_map_layer.tscn" id="3_ocrdf"]
+[ext_resource type="PackedScene" uid="uid://cuqru0vfn43mm" path="res://scene/levels/things/button.tscn" id="4_iorjr"]
+[ext_resource type="PackedScene" uid="uid://t4c08gxcmujx" path="res://scene/ConnectorA.tscn" id="4_lg4fo"]
+[ext_resource type="PackedScene" uid="uid://bl2k0exygjftv" path="res://scene/ConnectorB.tscn" id="5_5ksox"]
+[ext_resource type="PackedScene" uid="uid://c16q4ogvbml3w" path="res://scene/CableSystem.tscn" id="5_8hvcc"]
+[ext_resource type="PackedScene" uid="uid://btfiow1sl4uaa" path="res://scene/player.tscn" id="6_8hvcc"]
+[ext_resource type="PackedScene" uid="uid://dn47iry4xjoey" path="res://scene/CanvasLayer.tscn" id="8_imcex"]
+[ext_resource type="PackedScene" uid="uid://ctyx4h1n1yubj" path="res://scene/water.tscn" id="11_iim8x"]
+[ext_resource type="PackedScene" uid="uid://cqnixwvoy52bk" path="res://scene/levels/level_complete.tscn" id="12_iim8x"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iim8x"]
+texture = ExtResource("3_imcex")
+modulate_color = Color(0.23680499, 0.23680499, 0.23680499, 1)
+
+[node name="Level2" type="Node2D" unique_id=1222507131]
+
+[node name="Camera2D" parent="." unique_id=1594847341 instance=ExtResource("1_pksfy")]
+zoom = Vector2(2.5, 2.5)
+
+[node name="Panel" parent="." unique_id=1113134972 instance=ExtResource("2_6lncy")]
+offset_left = -231.0
+offset_top = -129.0
+offset_right = 233.0
+offset_bottom = 130.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_iim8x")
+
+[node name="TileMapLayer" parent="." unique_id=1962012291 instance=ExtResource("3_ocrdf")]
+tile_map_data = PackedByteArray("AAAQAAkAAAADAAwAAAAPAAkAAAADAAwAAAAOAAkAAAADAAwAAAANAAkAAAADAAwAAAAMAAkAAAADAAwAAAALAAkAAAADAAwAAAAKAAkAAAACAAwAAAAJAAkAAAADAAwAAAAIAAkAAAADAAwAAAAHAAkAAAADAAwAAAAGAAkAAAACAAwAAAAFAAkAAAADAAwAAAAEAAkAAAADAAwAAAADAAkAAAADAAwAAAACAAkAAAADAAwAAAABAAkAAAADAAwAAAAAAAkAAAADAAwAAAD//wkAAAADAAwAAAD+/wkAAAADAAwAAAD9/wkAAAACAAwAAAD8/wkAAAADAAwAAAD7/wkAAAADAAwAAAD6/wkAAAADAAwAAAD5/wkAAAADAAwAAAD4/wkAAAADAAwAAAD3/wkAAAADAAwAAAD2/wkAAAADAAwAAAD1/wkAAAADAAwAAAD0/wkAAAACAAwAAADz/wkAAAADAAwAAADy/wkAAAADAAwAAADx/wkAAAADAAwAAADw/wkAAAADAAwAAADv/wkAAAADAAwAAADu/wgAAAABAAoAAADu/wcAAAABAAoAAADu/wYAAAABAAoAAADu/wUAAAABAAoAAADu/wQAAAABAAkAAADu/wMAAAABAAoAAADu/wIAAAABAAoAAADu/wEAAAABAAoAAADu/wAAAAABAAoAAADu////AAABAAoAAADu//7/AAABAAoAAADu//3/AAABAAoAAADu//z/AAABAAoAAADu//v/AAABAAkAAADu//r/AAABAAoAAADu//n/AAABAAoAAADu//j/AAABAAoAAADu//f/AAABAAoAAADv//b/AAADAAgAAADw//b/AAADAAgAAADx//b/AAADAAgAAADy//b/AAADAAgAAADz//b/AAADAAgAAAD0//b/AAADAAgAAAD1//b/AAADAAgAAAD2//b/AAADAAgAAAD3//b/AAADAAgAAAD4//b/AAADAAgAAAD5//b/AAADAAgAAAD6//b/AAADAAgAAAD7//b/AAADAAgAAAD8//b/AAADAAgAAAD9//b/AAADAAgAAAD+//b/AAADAAgAAAD///b/AAADAAgAAAAAAPb/AAADAAgAAAABAPb/AAADAAgAAAACAPb/AAADAAgAAAADAPb/AAADAAgAAAAEAPb/AAADAAgAAAAFAPb/AAADAAgAAAAGAPb/AAADAAgAAAAHAPb/AAADAAgAAAAIAPb/AAADAAgAAAAJAPb/AAADAAgAAAAKAPb/AAADAAgAAAALAPb/AAADAAgAAAAMAPb/AAADAAgAAAANAPb/AAADAAgAAAAOAPb/AAADAAgAAAAPAPb/AAADAAgAAAAQAPb/AAADAAgAAAARAPf/AAAFAAoAAAARAPj/AAAFAAoAAAARAPn/AAAFAAoAAAARAPr/AAAFAAoAAAARAPv/AAAFAAoAAAARAPz/AAAFAAkAAAARAP3/AAAFAAoAAAARAP7/AAAFAAoAAAARAP//AAAFAAoAAAARAAAAAAAFAAoAAAARAAEAAAAFAAoAAAARAAIAAAAFAAoAAAARAAMAAAAFAAoAAAARAAQAAAAFAAkAAAARAAUAAAAFAAoAAAARAAYAAAAFAAoAAAARAAcAAAAFAAoAAAARAAgAAAAFAAoAAAD0//n/BAAFAAUAAAD0//r/BAANAAIAAAD0//v/BAANAAIAAAD0//z/BAANAAIAAAD0//3/BAANAAIAAAD0//7/BAANAAIAAAD0////BAANAAIAAAD0/wAABAANAAIAAAD0/wEABAANAAIAAAD0/wIABAANAAIAAAD0/wMABAANAAIAAAD0/wQABAANAAIAAAD0/wUABAANAAIAAAD0/wYABAAFAAUAAAD1//n/BAANAAIAAFD1////BAAHAAEAAFD1/wYABAAMAAEAAAD2//n/BAANAAIAAFD2/wYABAAMAAEAAAD3//n/BAANAAIAAFD3/wYABAAMAAEAAAD4//n/BAANAAIAAFD4/wYABAAMAAEAAAD5//n/BAANAAIAAFD5/wYABAAMAAEAAAD6//n/BAANAAIAAFD6/wYABAAMAAEAAAD7//n/BAANAAIAAFD7/wYABAAMAAEAAAD8//n/BAANAAIAAFD8/wAABAAFAAUAAAD8/wYABAAMAAEAAAD9//n/BAANAAIAAFD9/wYABAAMAAEAAAD+//n/BAANAAIAAFD+/wYABAAMAAEAAAD///n/BAANAAIAAFD//wYABAAMAAEAAAAAAPn/BAANAAIAAFAAAAYABAAMAAEAAAABAPn/BAANAAIAAFABAAYABAAMAAEAAAACAPn/BAANAAIAAFACAAYABAAMAAEAAAADAPn/BAANAAIAAFADAAYABAAMAAEAAAAEAPn/BAANAAIAAFAEAAYABAAMAAEAAAAFAPn/BAANAAIAAFAFAAYABAAMAAEAAAAGAPn/BAANAAIAAFAGAP7/BAAFAAUAAAAGAAYABAAMAAEAAAAHAPn/BAANAAIAAFAHAAYABAAMAAEAAAAIAPn/BAANAAIAAFAIAAYABAAMAAEAAAAJAPn/BAANAAIAAFAJAAYABAAMAAEAAAAKAPn/BAANAAIAAFAKAAYABAAMAAEAAAALAPn/BAAFAAUAAAALAPr/BAANAAIAADALAPv/BAANAAIAADALAPz/BAANAAIAADALAP3/BAANAAIAADALAP7/BAANAAIAADALAP//BAANAAIAADALAAAABAANAAIAADALAAEABAANAAIAADALAAIABAANAAIAADALAAMABAANAAIAADALAAUABAANAAIAADALAAYABAAFAAUAAADu/wkAAAABAAwAAADu//b/AAABAAgAAAARAPb/AAAFAAgAAAARAAkAAAAFAAwAAAALAAQABAALAAIAAAA=")
+
+[node name="Button" parent="." unique_id=1719597239 instance=ExtResource("4_iorjr")]
+offset_left = 97.0
+offset_top = -127.0
+offset_right = 168.0
+offset_bottom = -103.0
+
+[node name="CableSystem" parent="." unique_id=1767554943 instance=ExtResource("5_8hvcc")]
+position = Vector2(104, -138)
+
+[node name="ConnectorA" parent="." unique_id=763948339 instance=ExtResource("4_lg4fo")]
+position = Vector2(-172, 89)
+rotation = -3.1415927
+
+[node name="ConnectorB" parent="." unique_id=378573767 instance=ExtResource("5_5ksox")]
+position = Vector2(172, 91)
+
+[node name="CanvasLayer" parent="." unique_id=1515596906 instance=ExtResource("8_imcex")]
+
+[node name="Area2D" parent="." unique_id=856596342 instance=ExtResource("11_iim8x")]
+position = Vector2(-1, 86)
+
+[node name="Area2D2" parent="." unique_id=2125619711 instance=ExtResource("11_iim8x")]
+position = Vector2(0, -87)
+
+[node name="Area2D3" parent="." unique_id=1743984570 instance=ExtResource("11_iim8x")]
+position = Vector2(93, 86)
+
+[node name="Label" type="Label" parent="." unique_id=1513319636]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 66.0
+offset_top = -90.0
+offset_right = 152.0
+offset_bottom = -41.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+text = "لا تلمس الماء
+إنه خطير!"
+horizontal_alignment = 1
+
+[node name="Player" parent="." unique_id=175540246 instance=ExtResource("6_8hvcc")]
+position = Vector2(-161, 91)
+
+[node name="LevelComplete" parent="." unique_id=442079003 instance=ExtResource("12_iim8x")]

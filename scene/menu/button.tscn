@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dst4cg2w6l4hg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ym5sv"]
+bg_color = Color(0.9019608, 0.38431373, 0.09803922, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jansr"]
+bg_color = Color(1, 0.35686275, 0.078431375, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 4
+
+[node name="Button" type="Button" unique_id=1664885701]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -62.0
+offset_top = -9.0
+offset_right = 169.0
+offset_bottom = 74.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 38
+theme_override_styles/normal = SubResource("StyleBoxFlat_ym5sv")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jansr")
+text = "إلعب"

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c16q4ogvbml3w"]
+
+[ext_resource type="Script" uid="uid://di5qbgl1007t7" path="res://script/cable_system.gd" id="1_eqdbv"]
+
+[node name="CableSystem" type="Node2D" unique_id=1767554943]
+script = ExtResource("1_eqdbv")

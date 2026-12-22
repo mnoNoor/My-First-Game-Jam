@@ -1,0 +1,58 @@
+[gd_scene format=4 uid="uid://dx0hjahau1d1h"]
+
+[ext_resource type="PackedScene" uid="uid://bgchaoylsgehj" path="res://scene/levels/things/camera_2d.tscn" id="1_fcruq"]
+[ext_resource type="PackedScene" uid="uid://06yn68gmqqdj" path="res://scene/levels/things/panel.tscn" id="2_k7kyu"]
+[ext_resource type="Texture2D" uid="uid://b64qy0cgrgxo8" path="res://assets/MyPix/images/cham1.jpg" id="3_j04vv"]
+[ext_resource type="PackedScene" uid="uid://2ysgim34xqhl" path="res://scene/levels/things/tile_map_layer.tscn" id="4_6idcp"]
+[ext_resource type="PackedScene" uid="uid://bl2k0exygjftv" path="res://scene/ConnectorB.tscn" id="5_5yu4h"]
+[ext_resource type="PackedScene" uid="uid://cuqru0vfn43mm" path="res://scene/levels/things/button.tscn" id="5_abxrp"]
+[ext_resource type="PackedScene" uid="uid://t4c08gxcmujx" path="res://scene/ConnectorA.tscn" id="6_b5b7m"]
+[ext_resource type="PackedScene" uid="uid://dn47iry4xjoey" path="res://scene/CanvasLayer.tscn" id="7_owoeh"]
+[ext_resource type="PackedScene" uid="uid://c16q4ogvbml3w" path="res://scene/CableSystem.tscn" id="8_hyw8f"]
+[ext_resource type="PackedScene" uid="uid://btfiow1sl4uaa" path="res://scene/player.tscn" id="9_y23hw"]
+[ext_resource type="PackedScene" uid="uid://cqnixwvoy52bk" path="res://scene/levels/level_complete.tscn" id="11_abxrp"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kaqb2"]
+texture = ExtResource("3_j04vv")
+modulate_color = Color(0.2755206, 0.2755206, 0.2755206, 1)
+
+[node name="Level1" type="Node2D" unique_id=597088114]
+
+[node name="Panel" parent="." unique_id=1113134972 instance=ExtResource("2_k7kyu")]
+offset_top = -120.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_kaqb2")
+
+[node name="TileMapLayer" parent="." unique_id=1962012291 instance=ExtResource("4_6idcp")]
+tile_map_data = PackedByteArray("AAD0//r/BAAFAAUAAAD0//v/BAAMAAEAAFD0//z/BAAMAAEAAFD0//3/BAAMAAEAAFD0//7/BAAMAAEAAFD0////BAAMAAEAAFD0/wAABAAMAAEAAFD0/wEABAAMAAEAAFD0/wIABAAMAAEAAFD0/wMABAAMAAEAAFD0/wQABAAMAAEAAFD0/wUABAAFAAUAAAD1//r/BAAMAAEAADD1/wAABAAHAAEAAFD1/wUABAAMAAEAAAD2//r/BAAMAAEAADD2/wUABAAMAAEAAAD3//r/BAAMAAEAADD3/wUABAAMAAEAAAD4//r/BAAMAAEAADD4/wUABAAMAAEAAAD5//r/BAAMAAEAADD5/wUABAAMAAEAAAD6//r/BAAMAAEAADD6/wUABAAMAAEAAAD7//r/BAAMAAEAADD7/wUABAAMAAEAAAD8//r/BAAMAAEAADD8/wUABAAMAAEAAAD9//r/BAAMAAEAADD9/wUABAAMAAEAAAD+//r/BAAMAAEAADD+/wUABAAMAAEAAAD///r/BAAMAAEAADD//wUABAAMAAEAAAAAAPr/BAAMAAEAADAAAPv/BAAHAAEAADAAAAEABAAFAAUAAAAAAAQABAAHAAEAAAAAAAUABAAMAAEAAAABAPr/BAAMAAEAADABAAUABAAMAAEAAAACAPr/BAAMAAEAADACAAUABAAMAAEAAAADAPr/BAAMAAEAADADAAUABAAMAAEAAAAEAPr/BAAMAAEAADAEAAUABAAMAAEAAAAFAPr/BAAMAAEAADAFAAUABAAMAAEAAAAGAPr/BAAMAAEAADAGAAUABAAMAAEAAAAHAPr/BAAMAAEAADAHAAUABAAMAAEAAAAIAPr/BAAMAAEAADAIAAUABAAMAAEAAAAJAPr/BAAMAAEAADAJAAUABAAMAAEAAAAKAPr/BAAMAAEAADAKAAUABAAMAAEAAAALAPr/BAAFAAUAAAALAPv/BAAMAAEAAGALAPz/BAAMAAEAAGALAP3/BAAMAAEAAGALAP7/BAAMAAEAAGALAP//BAAMAAEAAGALAAAABAAMAAEAAGALAAEABAAMAAEAAGALAAIABAAMAAEAAGALAAMABAAMAAEAAGALAAUABAAFAAUAAAALAAQABAAMAAEAAGA=")
+
+[node name="Camera2D" parent="." unique_id=1594847341 instance=ExtResource("1_fcruq")]
+
+[node name="Button" parent="." unique_id=1719597239 instance=ExtResource("5_abxrp")]
+
+[node name="CableSystem" parent="." unique_id=1767554943 instance=ExtResource("8_hyw8f")]
+
+[node name="ConnectorA" parent="." unique_id=763948339 instance=ExtResource("6_b5b7m")]
+position = Vector2(-174, 72)
+rotation = -3.1415927
+collision_layer = 7
+collision_mask = 7
+
+[node name="ConnectorB" parent="." unique_id=179035331 instance=ExtResource("5_5yu4h")]
+position = Vector2(172, 71)
+collision_layer = 7
+collision_mask = 7
+
+[node name="Player" parent="." unique_id=175540246 instance=ExtResource("9_y23hw")]
+position = Vector2(-164, 72)
+
+[node name="CanvasLayer" parent="." unique_id=1515596906 instance=ExtResource("7_owoeh")]
+
+[node name="Label" type="Label" parent="." unique_id=145810560]
+offset_left = -113.0
+offset_top = -46.0
+offset_right = 117.0
+offset_bottom = -23.0
+text = "حاول إيصال السلك إلى الجانب الأخر"
+
+[node name="LevelComplete" parent="." unique_id=442079003 instance=ExtResource("11_abxrp")]
+main_menu_path = "uid://qw48ntcpxhy5"

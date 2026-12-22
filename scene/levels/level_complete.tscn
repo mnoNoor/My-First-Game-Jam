@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://cqnixwvoy52bk"]
+
+[ext_resource type="Script" uid="uid://cl5ekjubr4exf" path="res://script/level_complete.gd" id="1_ynsax"]
+
+[node name="LevelComplete" type="CanvasLayer" unique_id=442079003 groups=["level_complete"]]
+script = ExtResource("1_ynsax")
+main_menu_path = "uid://qw48ntcpxhy5"
+
+[node name="Overlay" type="Control" parent="." unique_id=1260153954]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Background" type="ColorRect" parent="Overlay" unique_id=9259338]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CenterContainer" type="CenterContainer" parent="Overlay" unique_id=1126245376]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 86.0
+
+[node name="PanelContainer" type="PanelContainer" parent="Overlay/CenterContainer" unique_id=731276076]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Overlay/CenterContainer/PanelContainer" unique_id=1046187821]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Overlay/CenterContainer/PanelContainer/MarginContainer" unique_id=663984503]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Overlay/CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=22262080]
+layout_mode = 2
+
+[node name="Message" type="Label" parent="Overlay/CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=48997858]
+layout_mode = 2
+
+[node name="NextButton" type="Button" parent="Overlay/CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=771810400]
+layout_mode = 2
+
+[node name="RestartButton" type="Button" parent="Overlay/CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=2076924927]
+layout_mode = 2
+
+[node name="MenuButton" type="Button" parent="Overlay/CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=37040364]
+layout_mode = 2

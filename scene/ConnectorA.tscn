@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://t4c08gxcmujx"]
+
+[ext_resource type="Texture2D" uid="uid://dedomgcom74hu" path="res://assets/MyPix/New Piskel (8).png" id="1_c5ubo"]
+[ext_resource type="PackedScene" uid="uid://ciaudarnimvoh" path="res://assets/MyPix/audio_stream_player_2d.tscn" id="2_3nksd"]
+[ext_resource type="AudioStream" uid="uid://chvhcag734mua" path="res://assets/MyPix/Audio/817550__silverdubloons__pickupcard04.wav" id="3_sksch"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xboxq"]
+atlas = ExtResource("1_c5ubo")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_smh75"]
+atlas = ExtResource("1_c5ubo")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nqrh2"]
+atlas = ExtResource("1_c5ubo")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aqvkj"]
+atlas = ExtResource("1_c5ubo")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nj0lt"]
+atlas = ExtResource("1_c5ubo")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nqrh2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xboxq")
+}],
+"loop": 1,
+"name": &"corner",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_smh75")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nqrh2")
+}],
+"loop": 1,
+"name": &"default_connecting",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aqvkj")
+}],
+"loop": 1,
+"name": &"wire",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nj0lt")
+}],
+"loop": 1,
+"name": &"with_the_player",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nj0lt"]
+size = Vector2(17, 13)
+
+[node name="ConnectorA" type="Area2D" unique_id=763948339 groups=["connector_a"]]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1406527345]
+position = Vector2(-1.4901161e-08, 0)
+scale = Vector2(0.8281251, 0.765625)
+sprite_frames = SubResource("SpriteFrames_nqrh2")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1421295685]
+position = Vector2(0.5, -0.5)
+shape = SubResource("RectangleShape2D_nj0lt")
+
+[node name="AudioStreamPlayer2D" parent="." unique_id=1687031514 instance=ExtResource("2_3nksd")]
+stream = ExtResource("3_sksch")

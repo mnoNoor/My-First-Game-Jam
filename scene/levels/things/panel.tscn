@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://06yn68gmqqdj"]
+
+[sub_resource type="Theme" id="Theme_fcruq"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_k7kyu"]
+
+[node name="Panel" type="Panel" unique_id=1113134972]
+offset_left = -214.0
+offset_top = -117.0
+offset_right = 212.0
+offset_bottom = 119.0
+theme = SubResource("Theme_fcruq")
+theme_override_styles/panel = SubResource("StyleBoxTexture_k7kyu")

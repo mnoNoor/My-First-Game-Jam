@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dn47iry4xjoey"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1515596906]
+
+[node name="Prompt" type="Label" parent="." unique_id=1835553021 groups=["interaction_prompt"]]
+offset_right = 40.0
+offset_bottom = 23.0
