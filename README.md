@@ -41,6 +41,6 @@ The current version features **4 levels**, inspired by different Syrian landmark
 Some of the assets used in this game:
 
 - [Reploit Pack 2 – Nico Pardo](https://nicopardo.itch.io/reploit-pack-2)
-- Music: [“My love (piano loop)” – Shady Dave](https://freesound.org/people/ShadyDave/sounds/325611/), CC BY-NC 4.0
+- Music: [“My love (piano loop)” – ShadyDave](https://freesound.org/people/ShadyDave/sounds/325611/), CC BY-NC 4.0
 
 All third-party assets belong to their respective creators and are subject to their original licenses.
