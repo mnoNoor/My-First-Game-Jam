@@ -2,7 +2,7 @@
 
 A 2D puzzle game inspired by Syria, developed during **Cham Jam**.
 
-[home page](Home_page.png)
+![home page](Home_page.png)
 
 ## About the Game
 
@@ -10,7 +10,7 @@ In *Wasla with the Network*, you control a character representing a beam of ligh
 
 The character moves in straight lines until it hits an obstacle (like light). You must figure out the correct paths to connect the cables and complete each level.
 
-[main level](main_image.png)
+![main level](main_image.png)
 
 ## Gameplay
 
@@ -22,6 +22,11 @@ The character moves in straight lines until it hits an obstacle (like light). Yo
 ## Levels
 
 The current version features **4 levels**, inspired by different Syrian landmarks and locations.
+
+## Controls
+
+- Arrow keys: move
+- E: pick up, connect or cancel the cable
 
 ## Development
 
@@ -36,6 +41,6 @@ The current version features **4 levels**, inspired by different Syrian landmark
 Some of the assets used in this game:
 
 - [Reploit Pack 2 – Nico Pardo](https://nicopardo.itch.io/reploit-pack-2)
-- [Sound Effect – Shady Dave](https://freesound.org/people/ShadyDave/sounds/325611/)
+- Music: [“My love (piano loop)” – Shady Dave](https://freesound.org/people/ShadyDave/sounds/325611/), CC BY-NC 4.0
 
 All third-party assets belong to their respective creators and are subject to their original licenses.
